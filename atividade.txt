@@ -1,0 +1,36 @@
+Respostas das questões 
+ 
+1. R: É um sistema que registra e salva todas as alterações feitas nos arquivos ao longo do tempo, permitindo que a gente consiga ver versões antigas, comparar mudanças ou até voltar para uma versão anterior se algo der errado. A maior vantagem é a segurança e o controle: não perdemos trabalho, sabemos o que foi mudado e conseguimos trabalhar sem medo de bagunçar o projeto.
+ 
+2. R: Ele serve para mostrar como estão os arquivos no momento — se tem arquivos novos que ainda não foram salvos no Git, se arquivos foram alterados, ou se já estão prontos para serem gravados. É como uma "visão geral" do que está acontecendo.
+ 
+3. R: git init 
+ 
+4. R: Significa que o arquivo é novo, o Git sabe que ele existe, mas ainda não está sendo acompanhado — ou seja, nenhuma versão dele foi gravada ainda, e ele não faz parte do histórico do projeto até a gente adicioná-lo.
+ 
+5. R:Ambos servem para colocar arquivos na área de preparação, antes de confirmar as alterações.
+                git add .  adiciona TODOS os arquivos novos ou modificados da pasta atual de uma vez.
+               git add <nome_do_arquivo>  adiciona apenas UM arquivo específico, que a gente escolhe pelo nome.
+ 
+6. R:Ela serve para que a gente escreva logo uma explicação curta dizendo o que mudou nessa versão, sem precisar abrir outro programa para escrever depois.
+ 
+7. R:O Git vai abrir um editor de texto para que você escreva e salve uma mensagem explicativa. Se você fechar sem escrever nada, o comando não funciona e o commit não é criado.
+ 
+8. R:git log 
+ 
+9. R:Ele serve para ligar o seu projeto que está salvo só no seu computador (repositório local) com o projeto que você criou na internet, no GitHub (repositório remoto). O  origin  é só o nome padrão que damos a essa conexão.
+ 
+10. R:Local: É a pasta do projeto que fica no seu próprio computador, onde você trabalha, cria arquivos e faz tudo sem precisar de internet.
+ Remoto: É a versão do projeto que fica na nuvem, nos servidores do GitHub, acessível pela internet — serve para fazer cópia de segurança, compartilhar com outras pessoas e trabalhar em grupo.
+ 
+11. R: git push origin master 
+ 
+12. R:Porque  .txt  e  .md  são arquivos de texto puro: o Git consegue ver exatamente qual linha foi alterada, qual palavra mudou, etc. Já o  .docx  (Word) é um formato que guarda muita informação extra, e o Git não consegue comparar as mudanças direito — para ele, parece que o arquivo mudou tudo, mesmo que você tenha mudado só uma palavra.
+ 
+13. R:É a pasta mais importante de todas: é ali que o Git guarda toda a informação do versionamento — todo o histórico, todas as versões, configurações do repositório. Se apagar ela, você perde o controle de versões, e a pasta volta a ser uma pasta comum.
+ 
+14. R:Ele vai aparecer como Modificado / Modified, ou seja, já foi salvo antes, mas teve alterações que ainda não foram preparadas nem confirmadas.
+ 
+15. R:Primeiro temos que criar o repositório lá no GitHub, pegar o endereço (URL) dele e vincular o repositório local ao remoto usando o comando  git remote add origin <URL> . Sem essa ligação, o Git não sabe para onde enviar os arquivos!
+ 
+ 
