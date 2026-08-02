@@ -1,0 +1,30 @@
+void main() {
+double peso = 60 ;
+double altura = 1.50;
+  
+ double  Resultado = peso /( altura * altura);
+  
+if(Resultado < 18.5) {
+  print('Voce deveria se alimentar mais esta abaixo do peso');
+}
+
+else if (Resultado > 29.9) {
+  print('Voce esta com sobrepeso,Precisa melhorar a dieta'); 
+}
+else {
+  print('Voce esta no peso normal,Parabéns continue assim'); 
+}
+   
+   
+ }
+
+
+
+
+
+
+
+
+
+
+

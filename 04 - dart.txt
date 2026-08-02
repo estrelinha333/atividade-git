@@ -1,0 +1,22 @@
+: void main() {
+
+  double valorTotal = 250.00; 
+  double percentualDesconto = 0.0;
+
+ 
+  if (valorTotal > 200.00) {
+    percentualDesconto = 15.0; 
+  } else if (valorTotal >= 100.00 && valorTotal <= 200.00) {
+    percentualDesconto = 10.0; 
+  } else {
+    percentualDesconto = 0.0;  
+  }
+
+  double valorDoDesconto = (valorTotal * percentualDesconto) / 100;
+  
+
+  double valorFinal = valorTotal - valorDoDesconto;
+
+  print('Desconto aplicado: $percentualDesconto% (R\$ $valorDoDesconto)');
+  print('Valor final a pagar: R\$ $valorFinal');
+}

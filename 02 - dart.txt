@@ -1,0 +1,19 @@
+void main() {
+  double aluno1= 10;
+  double aluno2= 10;
+  double aluno3= 10;
+  
+  double Resultado =  (aluno1 + aluno2 + aluno3)/3;
+
+  if (Resultado >= 7.0) {    
+ print(" Aprovado ");  
+ }
+
+ else if (Resultado < 5.0) {     print(" Reprovado"); 
+
+
+
+  } else {   
+  print(" Você esta de recupração");   
+  }
+}
